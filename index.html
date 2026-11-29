@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Md. Sabit Bin Arif — Computer Science Student, AI & Machine Learning Enthusiast, and Web Developer." />
+  <title>Md. Sabit Bin Arif | CS Student & AI/ML Developer</title>
+
+  <!-- Google Fonts: Space Grotesk (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= STICKY NAVIGATION ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" aria-label="Home">
+        Md. Sabit <span class="accent-text">Bin Arif</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#research" class="nav-link">Research</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle Theme">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content reveal">
+        <div class="hero-badge">
+          <span class="status-dot"></span> Open to Research &amp; Software Opportunities
+        </div>
+        <h1 class="hero-title">Md. Sabit Bin Arif</h1>
+        <p class="hero-role">
+          Computer Science Student <span class="separator">|</span> AI &amp; Machine Learning Enthusiast <span class="separator">|</span> Web Developer
+        </p>
+        <p class="hero-tagline">
+          BSc in CSE (Information Systems) student at AIUB with hands-on experience in machine learning, computer vision, full-stack web development, and published academic research.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            View My Projects
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            GitHub Profile
+          </a>
+          <a href="resume.pdf" download class="btn btn-outline">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & EDUCATION ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Background</span>
+          <h2 class="section-title">About Me &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Bio & Personal Highlights -->
+          <div class="about-card card reveal">
+            <h3>Who I Am</h3>
+            <p class="bio-text">
+              I am a passionate Computer Science and Engineering undergraduate (Major in Information Systems) at <strong>American International University-Bangladesh (AIUB)</strong> with a <strong>CGPA of 3.66</strong>. My research and development interests span Artificial Intelligence, Machine Learning, Software Engineering, Software Quality Assurance &amp; Testing, and Data Mining.
+            </p>
+            <p class="bio-text">
+              Alongside my academic and technical work, I have leadership and entrepreneurial experience as a Director at <strong>Rafahia</strong> and a background in freelance graphic design.
+            </p>
+
+            <div class="meta-pills-group">
+              <div class="meta-block">
+                <h4>Languages</h4>
+                <div class="pill-list">
+                  <span class="pill">Bangla (Native)</span>
+                  <span class="pill">English (Professional)</span>
+                  <span class="pill">Hindi (Working Proficiency)</span>
+                </div>
+              </div>
+              <div class="meta-block">
+                <h4>Interests &amp; Sports</h4>
+                <div class="pill-list">
+                  <span class="pill">Cricket</span>
+                  <span class="pill">Football</span>
+                  <span class="pill">Badminton</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Timeline -->
+          <div class="education-card card reveal">
+            <h3>Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date">2023 – Present</span>
+                <h4 class="timeline-title">BSc in Computer Science &amp; Engineering</h4>
+                <p class="timeline-org">American International University–Bangladesh (AIUB)</p>
+                <p class="timeline-detail">Major in Information Systems &bull; <strong>CGPA: 3.66</strong></p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date">2022</span>
+                <h4 class="timeline-title">Higher Secondary Certificate (HSC) — Science</h4>
+                <p class="timeline-org">Government Science College</p>
+                <p class="timeline-detail"><strong>GPA: 5.00</strong></p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date">2020</span>
+                <h4 class="timeline-title">Secondary School Certificate (SSC) — Science</h4>
+                <p class="timeline-org">Government Laboratory High School</p>
+                <p class="timeline-detail"><strong>GPA: 5.00</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS & COURSEWORK ================= -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Capabilities</span>
+          <h2 class="section-title">Technical Skills &amp; Coursework</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card card reveal">
+            <div class="skill-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3>Programming &amp; Web</h3>
+            <div class="tag-cloud">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-card card reveal">
+            <div class="skill-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 4 4v2a4 4 0 0 1-4 4h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1-4-4v-2a4 4 0 0 1 4-4h2V6a4 4 0 0 1 4-4z"></path></svg>
+            </div>
+            <h3>AI, Data &amp; Office Tools</h3>
+            <div class="tag-cloud">
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">Computer Vision</span>
+              <span class="skill-tag">Data Mining</span>
+              <span class="skill-tag">MS Excel</span>
+              <span class="skill-tag">Google Sheets</span>
+              <span class="skill-tag">MS Word</span>
+              <span class="skill-tag">PowerPoint</span>
+            </div>
+          </div>
+
+          <div class="skill-card card reveal">
+            <div class="skill-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg>
+            </div>
+            <h3>Design &amp; Soft Skills</h3>
+            <div class="tag-cloud">
+              <span class="skill-tag">Adobe Illustrator</span>
+              <span class="skill-tag">Adobe Photoshop</span>
+              <span class="skill-tag">Graphic Design</span>
+              <span class="skill-tag">Customer Communication</span>
+              <span class="skill-tag">Leadership</span>
+              <span class="skill-tag">Attention to Detail</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Academic Courses -->
+        <div class="coursework-box card reveal">
+          <h3>Key Academic Courses (2023–2026)</h3>
+          <div class="course-list">
+            <span class="course-badge">Machine Learning</span>
+            <span class="course-badge">Computer Vision &amp; Pattern Recognition</span>
+            <span class="course-badge">Artificial Intelligence &amp; Expert Systems</span>
+            <span class="course-badge">Software Quality &amp; Testing</span>
+            <span class="course-badge">Web Technologies</span>
+            <span class="course-badge">Compiler Design</span>
+            <span class="course-badge">Computer Graphics</span>
+            <span class="course-badge">Microprocessor &amp; Embedded Systems</span>
+            <span class="course-badge">Computational Statistics &amp; Probability</span>
+            <span class="course-badge">Discrete Mathematics</span>
+            <span class="course-badge">CISCO Introduction to Computer Studies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button class="filter-btn" data-filter="ai-ml" role="tab" aria-selected="false">AI / ML</button>
+          <button class="filter-btn" data-filter="web-software" role="tab" aria-selected="false">Web &amp; Software</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card reveal" data-category="ai-ml">
+            <div class="project-top">
+              <span class="project-year">2026</span>
+              <a href="https://github.com/DWDM.git" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository for Winter-Specific PM2.5 Prediction in Dhaka">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code</span>
+              </a>
+            </div>
+            <h3 class="project-title">Winter-Specific PM2.5 Prediction in Dhaka</h3>
+            <p class="project-desc">
+              Comparative feature selection and supervised machine learning pipeline for high-pollution episode detection, built with a reproducible CUDA workflow and documented as an IEEE research paper.
+            </p>
+            <div class="project-tags">
+              <span>AI/ML</span>
+              <span>Python</span>
+              <span>CUDA</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal" data-category="ai-ml">
+            <div class="project-top">
+              <span class="project-year">2026</span>
+              <a href="https://github.com/CVPR.git" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository for Custom CNN-Based Classification Model">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code</span>
+              </a>
+            </div>
+            <h3 class="project-title">Custom CNN-Based Classification Model</h3>
+            <p class="project-desc">
+              Structured computer vision and pattern recognition project implementing a custom Convolutional Neural Network for image classification tasks.
+            </p>
+            <div class="project-tags">
+              <span>AI/ML</span>
+              <span>Computer Vision</span>
+              <span>Python</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card reveal" data-category="web-software">
+            <div class="project-top">
+              <span class="project-year">2026</span>
+              <a href="https://github.com/Web-Technology.git" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository for HelpSphere">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code</span>
+              </a>
+            </div>
+            <h3 class="project-title">HelpSphere: Web-Based Donation Management System</h3>
+            <p class="project-desc">
+              Full-stack web application designed to streamline donation tracking, donor engagement, and campaign management.
+            </p>
+            <div class="project-tags">
+              <span>Web &amp; Software</span>
+              <span>HTML/CSS/JS</span>
+              <span>PHP</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card reveal" data-category="web-software">
+            <div class="project-top">
+              <span class="project-year">2025</span>
+              <a href="https://github.com/Travello.git" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository for Travello">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code</span>
+              </a>
+            </div>
+            <h3 class="project-title">Travello</h3>
+            <p class="project-desc">
+              Software engineering project delivering an end-to-end travel planning and management solution built following structured SDLC practices.
+            </p>
+            <div class="project-tags">
+              <span>Web &amp; Software</span>
+              <span>Software Engineering</span>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card card reveal" data-category="web-software">
+            <div class="project-top">
+              <span class="project-year">2024</span>
+              <span class="project-badge-muted">Database Project</span>
+            </div>
+            <h3 class="project-title">Online Shop Management System</h3>
+            <p class="project-desc">
+              Relational database management project built to handle inventory, customer records, and order processing for e-commerce operations.
+            </p>
+            <div class="project-tags">
+              <span>Web &amp; Software</span>
+              <span>Database</span>
+              <span>SQL</span>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card card reveal" data-category="web-software">
+            <div class="project-top">
+              <span class="project-year">2024</span>
+              <span class="project-badge-muted">Desktop / OOP</span>
+            </div>
+            <h3 class="project-title">Road Warriors</h3>
+            <p class="project-desc">
+              Object-oriented desktop application/game developed in Java demonstrating core OOP principles and interactive GUI design.
+            </p>
+            <div class="project-tags">
+              <span>Web &amp; Software</span>
+              <span>Java</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH & PUBLICATIONS ================= -->
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Academic Contributions</span>
+          <h2 class="section-title">Research &amp; Publications</h2>
+        </div>
+
+        <div class="research-list">
+          <article class="research-card card reveal">
+            <div class="research-number">01</div>
+            <div class="research-body">
+              <span class="research-type">Published Conference Paper</span>
+              <h3>The Impact of Family Influence on the Educational Choices of Bangladeshi Female Medical Aspirants</h3>
+            </div>
+            <a href="https://researchgate.net" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              ResearchGate
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </article>
+
+          <article class="research-card card reveal">
+            <div class="research-number">02</div>
+            <div class="research-body">
+              <span class="research-type">Published Conference Paper</span>
+              <h3>Trends in Gender-Based Violence and Child Protection in Bangladesh</h3>
+            </div>
+            <a href="https://researchgate.net" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              ResearchGate
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </article>
+
+          <article class="research-card card reveal">
+            <div class="research-number">03</div>
+            <div class="research-body">
+              <span class="research-type">Published Conference Paper</span>
+              <h3>Bangladesh's Agricultural Revolution: Exploring the Impact of Investment and Technology</h3>
+            </div>
+            <a href="https://researchgate.net" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              ResearchGate
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & VOLUNTEERING ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Leadership &amp; Service</span>
+          <h2 class="section-title">Experience &amp; Volunteering</h2>
+        </div>
+
+        <div class="exp-timeline">
+          <div class="exp-item card reveal">
+            <div class="exp-header">
+              <div>
+                <h3>Director</h3>
+                <p class="exp-org">Rafahia (Online Shop &amp; Fashion Accessories)</p>
+              </div>
+              <span class="exp-date">2023 – Present</span>
+            </div>
+            <p class="exp-desc">
+              Manage customer communications and oversee customer database updates, edits, and order records aligned with product updates.
+            </p>
+          </div>
+
+          <div class="exp-item card reveal">
+            <div class="exp-header">
+              <div>
+                <h3>Volunteer</h3>
+                <p class="exp-org">American International University–Bangladesh (AIUB)</p>
+              </div>
+              <span class="exp-date">2024 – 2025</span>
+            </div>
+            <p class="exp-desc">
+              Coordinated participant outreach and helped organize campus events including Quiz Mania.
+            </p>
+          </div>
+
+          <div class="exp-item card reveal">
+            <div class="exp-header">
+              <div>
+                <h3>Campus Ambassador</h3>
+                <p class="exp-org">Amar Somoy Amar Desh (Non-profit Organization)</p>
+              </div>
+              <span class="exp-date">2022 – 2023</span>
+            </div>
+            <p class="exp-desc">
+              Mobilized event participants and contributed to fundraising initiatives.
+            </p>
+          </div>
+
+          <div class="exp-item card reveal">
+            <div class="exp-header">
+              <div>
+                <h3>Volunteer</h3>
+                <p class="exp-org">Amar Somoy Amar Desh (Non-profit Organization)</p>
+              </div>
+              <span class="exp-date">2021 – 2022</span>
+            </div>
+            <p class="exp-desc">
+              Participated in environmental conservation drives and disaster relief operations.
+            </p>
+          </div>
+
+          <div class="exp-item card reveal">
+            <div class="exp-header">
+              <div>
+                <h3>Freelance Graphics Designer</h3>
+                <p class="exp-org">Fiverr</p>
+              </div>
+              <span class="exp-date">2018 – 2021</span>
+            </div>
+            <p class="exp-desc">
+              Designed custom brand logos and collaborated with international clients to deliver tailored visual assets.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Info -->
+          <div class="contact-info card reveal">
+            <h3>Let's Connect</h3>
+            <p class="contact-intro">
+              Interested in collaborating on machine learning research, web development projects, or software engineering roles? Feel free to reach out directly or send a message.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <div class="contact-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <p>Mirpur, Dhaka-1216, Bangladesh</p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="email-copy-wrapper">
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <p><a href="mailto:mdsabitabir@gmail.com" id="email-address">mdsabitabir@gmail.com</a></p>
+                  </div>
+                  <button type="button" class="btn-copy" id="copy-email-btn" aria-label="Copy email address">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    <span id="copy-btn-text">Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <p>
+                    <a href="tel:+8801721197089">+880 1721-197089</a> /
+                    <a href="tel:+8801408489026">+880 1408-489026</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                GitHub
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form (Configured with your Web3Forms Access Key) -->
+          <form class="contact-form card reveal" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="fc8e055b-96ce-4304-967e-1e11f0a7f55d" />
+
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Research collaboration, project inquiry..." required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Md. Sabit Bin Arif. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:mdsabitabir@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
