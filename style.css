@@ -377,6 +377,32 @@ ul {
   text-align: center;
 }
 
+.hero-avatar-wrapper {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--accent-gradient);
+  box-shadow: 0 12px 32px rgba(56, 189, 248, 0.25);
+  margin-bottom: 1.35rem;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.hero-avatar-wrapper:hover {
+  transform: scale(1.04);
+  box-shadow: 0 16px 38px rgba(56, 189, 248, 0.38);
+}
+
+.hero-avatar {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  background-color: var(--bg-card);
+  border: 3px solid var(--bg-primary);
+}
+
 .hero-badge {
   display: inline-flex;
   align-items: center;
